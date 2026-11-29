@@ -1,0 +1,5 @@
+node_modules/
+data/votes.json
+music-matchup-site.zip
+.DS_Store
+Thumbs.db
