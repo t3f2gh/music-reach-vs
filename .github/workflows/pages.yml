@@ -26,8 +26,20 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir public
-          cp index.html public/index.html
-          cp -r audio artists covers public/
+          cat > public/index.html <<'EOF'
+          <!doctype html>
+          <html lang="en">
+            <head>
+              <meta charset="utf-8">
+              <meta http-equiv="refresh" content="0;url=https://music-reach-vs.pages.dev/">
+              <link rel="canonical" href="https://music-reach-vs.pages.dev/">
+              <title>Music Reach VS moved</title>
+            </head>
+            <body>
+              <p>Music Reach VS has moved to <a href="https://music-reach-vs.pages.dev/">music-reach-vs.pages.dev</a>.</p>
+            </body>
+          </html>
+          EOF
           touch public/.nojekyll
       - name: Configure Pages
         uses: actions/configure-pages@v5
