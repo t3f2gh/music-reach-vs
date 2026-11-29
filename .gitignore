@@ -1,4 +1,5 @@
 node_modules/
+public/
 data/votes.json
 music-matchup-site.zip
 .DS_Store
